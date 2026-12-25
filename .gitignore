@@ -1,0 +1,33 @@
+# Original backup folder and external repository
+Material-Alejandra/
+external/PMS/
+
+# Personal documents (NEVER commit)
+contrato/
+
+# Private / copyrighted data and papers
+data/raw/
+docs/papers/
+/*.pdf
+*.xlsx
+*.xls
+
+# Licenses and credentials (NEVER commit)
+gurobi.lic
+*.lic
+.env
+
+# Python / Conda / Jupyter / LaTeX / Windows
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+env/
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+.DS_Store
+Thumbs.db
